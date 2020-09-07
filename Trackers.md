@@ -2,6 +2,7 @@
 
 ## bobshop_config
 Global config for the shop
+
 Fields
 - shop_name, Text Field
 - active, 
@@ -16,4 +17,6 @@ Fields
 
 ## bobshop_order_items
 The items per order
+
+Fields
 - article_number
