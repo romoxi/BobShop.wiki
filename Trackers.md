@@ -1,6 +1,18 @@
 # Required Trackers
 
 ## bobshop_config
+Global config for the shop
 Fields
 - shop_name, Text Field
 - active, 
+
+## bobshop_orders
+Orders per session 
+Fields
+- order_number
+- session_id
+- user
+
+## bobshop_order_items
+The items per order
+- article_number
