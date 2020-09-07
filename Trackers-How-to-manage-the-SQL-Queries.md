@@ -14,9 +14,9 @@
             );
     
 The result array is something like that:
-Array ( 
+    
+    Array ( 
     [0] => Array ( [itemId] => 5 [name] => shop_name [value] => Shop 1 ) 
     [1] => Array ( [itemId] => 5 [name] => active [value] => y ) 
     [2] => Array ( [itemId] => 5 [name] => add_to_cart_button_text [value] => Add to Cart ) 
-) 
-
+    )
