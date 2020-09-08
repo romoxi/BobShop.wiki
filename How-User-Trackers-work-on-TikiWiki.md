@@ -6,6 +6,7 @@ In the DB are the folloing tables
 
 ## tiki_trackers
 
+
 ## tiki_tracker_fields
 
 ## tiki_tracker_items
