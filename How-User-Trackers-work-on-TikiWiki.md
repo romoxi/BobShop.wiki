@@ -2,7 +2,7 @@ Unfortunately the I found no description how the tracker stuff is managed in the
 
 By study some code, take a look at the tabels in the DB and a little bit trial and error I found out:
 
-In the DB are the folloing tables
+In the DB are the following tables:
 
 ## tiki_trackers
 - trackerId (unique ID)
@@ -14,14 +14,14 @@ In the DB are the folloing tables
 - items (number of item in the tracker)
 
 ## tiki_tracker_fields
-- fieldId
-- trackerId
-- name
-- permName
+- fieldId (unique ID)
+- trackerId (ID from tiki_trackers)
+- name (some name for the field - is displayed in the form where you manage the trackers)
+- permName (permanent fieldname - should not be changed)
 - and a lot of more (not interesting for understanding the concept)
 
 ## tiki_tracker_items
-- itemId
+- itemId (unique ID)
 - trackerId
 - created
 - createdBy
@@ -30,9 +30,9 @@ In the DB are the folloing tables
 - lastModifBy
 
 ## tiki_tracker_item_fields
-- itemId
-- fieldId
-- value
+- itemId (from tiki_trackers_items)
+- fieldId (the fieldId from tiki_trackers_fields)
+- value (here comes the stuff you want to store)
 
 ## tiki_tracker_item_attachments
 dont know anything about
