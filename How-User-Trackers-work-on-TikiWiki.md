@@ -49,4 +49,11 @@ First you have to kown the right trackerId.
 Insert a new record in tiki_tracker_items. The Field itemId is auto increment by the database.
 Read the last_insert_id.
 
+Get the fieldId from tiki_tracker_fields for the field you want to save a value.
+
+Insert a new record in tiki_tracker_item_fields with the fieldId, the last_insert_id and the value you want to save.
+
+
+
+
 
