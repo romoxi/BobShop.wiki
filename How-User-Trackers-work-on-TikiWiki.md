@@ -42,3 +42,11 @@ dont know anything about
 
 ## tiki_tracker_options
 dont know anything about
+
+# Inserting a new Item in a Tracker
+
+First you have to kown the right trackerId.
+Insert a new record in tiki_tracker_items. The Field itemId is auto increment by the database.
+Read the last_insert_id.
+
+
