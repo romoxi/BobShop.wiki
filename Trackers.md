@@ -5,7 +5,8 @@ Global config for the shop
 
 Fields
 - shop_name, Text Field
-- active, 
+- active, Text field
+- add_to_cart_button_text, Text Field
 
 ## bobshop_orders
 Orders per session
@@ -20,3 +21,5 @@ The items per order
 
 Fields
 - article_number
+- order_number
+- quantity
