@@ -1,6 +1,6 @@
 # get_tracker_shop_config()
 Returns a array with all available config variables.
-
+<
 Array ( 
 [ordersTrackerId] => 9 
 [orderItemsTrackerId] => 10 
@@ -26,3 +26,4 @@ Array (
 [shopConfig_shippingCostCat1] => 5 
 [shopConfig_shippingCostCat2] => 12 
 )
+>
