@@ -42,5 +42,5 @@ Fields:
 - shippingCat (number); category from the config tracker for calculate the shipping costs
 - category (text); product category
 - pic1 (files); picture
-- wikipage; name of the wikipage from the product
+- wikipage (wiki page); the first line is the name of a wikipage
 
