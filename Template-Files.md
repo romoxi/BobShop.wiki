@@ -12,3 +12,7 @@ where * is the name of the template
 
 ## shop.tpl
 Shows all products
+Detailbutton
+
+## shop_article_detail.tpl
+Shows one product in Detail
