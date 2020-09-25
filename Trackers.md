@@ -10,6 +10,9 @@ Fields
 - cashierbutton, Text Field
 - shippingCostCat1, numeric (shipping costs for articel with shipping cat 1)
 - shippingCostCat2
+- taxrateCat1;
+- taxrateCat2;
+-
 
 ## bobshop_orders
 Orders per session
@@ -26,3 +29,18 @@ Fields
 - article_number
 - order_number
 - quantity
+
+## bobshop_products
+The products to be sold.
+
+Fields:
+- articleId (text); unique Id for the article
+- name (text); name of the product
+- description (textarea); 
+- price (number); price without VAT
+- taxrateCat (number); tax rate from the config tracker (0 if no tax)
+- shippingCat (number); category from the config tracker for calculate the shipping costs
+- category (number); product category
+- pic1 (files); picture
+- wikipage; name of the wikipage from the product
+
