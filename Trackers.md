@@ -34,7 +34,7 @@ Fields
 The products to be sold.
 
 Fields:
-- articleId (text); unique Id for the article
+- productId(text); unique Id for the product
 - name (text); name of the product
 - description (textarea); 
 - price (number); price without VAT
