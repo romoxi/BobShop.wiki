@@ -3,6 +3,7 @@ Returns a array with all available config variables.
 
 ## Return values
 	`Array ( 
+	[productsTrackerId] => 1 
 	[ordersTrackerId] => 9 
 	[orderItemsTrackerId] => 10 
 	[orderItemsFields] => Array ( 
