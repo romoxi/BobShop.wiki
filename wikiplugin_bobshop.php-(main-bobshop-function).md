@@ -27,6 +27,10 @@ The function wikiplugin_bobshop($data, $params) will be executet. It should cont
 To use the $params, you have to use `extract($params, EXTR_SKIP)`.
 
 ## Params used in bobshop
+### type = show_shop
+Print the articles
+The layout is defined in the template wikiplugin_bobshop_shop.tpl.
+
 ### type = add_to_cart_button
 Print the "add to cart button".
 The layout is defined in the template wikiplugin_bobshop_button_add.tpl.
