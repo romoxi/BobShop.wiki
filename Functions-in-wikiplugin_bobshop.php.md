@@ -21,6 +21,8 @@ Returns a array with all available config variables.
 	[sessionIdFieldId] => 24 
 	[ordersUserFieldId] => 25 
 	[shopConfigItemId] => 5 
+
+
 	[shopConfig_shop_name] => Shop 24 
 	[shopConfig_active] => y 
 	[shopConfig_add_to_cart_button_text] => Add to Cart (bob) 
@@ -28,3 +30,5 @@ Returns a array with all available config variables.
 	[shopConfig_shippingCostCat1] => 5 
 	[shopConfig_shippingCostCat2] => 12 
 	)`
+
+## get
