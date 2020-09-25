@@ -40,7 +40,7 @@ Fields:
 - price (number); price without VAT
 - taxrateCat (number); tax rate from the config tracker (0 if no tax)
 - shippingCat (number); category from the config tracker for calculate the shipping costs
-- category (number); product category
+- category (text); product category
 - pic1 (files); picture
 - wikipage; name of the wikipage from the product
 
