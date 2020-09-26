@@ -17,3 +17,10 @@ A button links to the detailpage
 
 ## shop_article_detail.tpl
 Shows one product in Detail. The add to cart button is displayed.
+
+## cart.tpl
+Shows the shopping cart
+
+## cashierpage.tpl
+Summary of the cart and shippment
+Selection for payment
