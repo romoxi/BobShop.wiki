@@ -11,8 +11,9 @@ and are named as followed
 where * is the name of the template
 
 ## shop.tpl
-Shows all products
-Detailbutton
+Shows all products.
+
+A button links to the detailpage
 
 ## shop_article_detail.tpl
-Shows one product in Detail
+Shows one product in Detail. The add to cart button is displayed.
