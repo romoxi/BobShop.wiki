@@ -11,7 +11,7 @@ Returns a array with all available config variables.
 		[articleNumberFieldId] => articleNumber 
 		[quantityFieldId] => quantity ) 
 	[orderItemsOrderNumberFieldId] => 27 
-	[articleNumberFieldId] => 26 
+	[productIdFieldId] => 26 
 	[quantityFieldId] => 28 
 	[orderFields] => Array ( 
 		[ordersOrderNumberFieldId] => orderNumber 
