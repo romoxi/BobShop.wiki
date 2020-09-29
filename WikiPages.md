@@ -11,4 +11,28 @@ To call the plugin bobshop the follwoing syntax is used:
 
 This will call the template "wikiplugin_bobshop_shop.tpl".
 
+## bobshop_cart
+Will show the shopping cart
+
+     `{bobshop type=show_cart}`
+
+
+## bobshop_cashierpage
+Will show the cashierpage
+
+     `{bobshop type=show_cashier}`
+
+The user have to be logged in to see the cashierpage.
+If no user is logged in, there will be shown the login site and a link to register for new users.
+
+
+## bobshop_checkout
+Shows teh summary of the complete order:
+
+     `{bobshop type=checkout}`
+
+## bobshop_order_submitted
+After the order was submitted.
+
+
 
