@@ -13,13 +13,20 @@ where * is the name of the template
 ## shop.tpl
 Shows all products.
 
-A button links to the detailpage
+A button links to the detailpage is provided
+
 
 ## shop_article_detail.tpl
-Shows one product in Detail. The add to cart button is displayed.
+Shows one product in Detail. 
+
+The add to cart button is displayed.
+
+If there is a wikipage stored in the products tracker, it will be displayed.
+
 
 ## cart.tpl
 Shows the shopping cart
+
 
 ## cashierpage.tpl
 Summary of the cart and shippment
