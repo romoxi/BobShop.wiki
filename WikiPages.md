@@ -1,5 +1,5 @@
-# WikiPages and WikiTemplates 
-(not template-files *.tpl)
+# WikiPages
+These pages can be edited as normal wiki pages. You have to call teh plubin bobshop in each of it as shown below.
 
 ## Shop
 You not really need this site, but in the standard configuration it will be used to show some products from the products tracker.
