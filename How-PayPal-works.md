@@ -15,12 +15,12 @@ Paypal offers a sandbox for testing our scripts.
      - The 'Account ID'  is later called 'merchant_id' (in case the account is the merchant)
      - Password: Change the password and you can try to login with https://sandbox.paypal.com
 
-**2. we a REST API app
+**2. we a REST API app**
 - [My Apps & Credentials] > [Create app]
      - this app have to be joined to one of the account from step 1. 
      - the provided 'Client ID' and 'Secret' will be used later
 
-**3. transfer money from account to account
+**3. transfer money from account to account**
 - PayPal want us to create an 'order'
      - the order contains a ammount, currency and some info about the payee (merchant)
      - there is no reference to the payer (customer)
