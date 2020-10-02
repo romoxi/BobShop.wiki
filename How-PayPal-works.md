@@ -20,12 +20,25 @@ Paypal offers a sandbox for testing our scripts.
      - this app have to be joined to one of the account from step 1. 
      - the provided 'Client ID' and 'Secret' will be used later
 
-**3. transfer money from account to account**
-- PayPal want us to create an 'order'
-     - the order contains a ammount, currency and some info about the payee (merchant)
-     - there is no reference to the payer (customer)
-     - when we create the order we will get an ID
-- the payer have to authorize the 'order'
-     - for this there is a spezial URL
-- finally we can 
+**3. transfer money from account to account** 
+ 
+**3.1 PayPal want us to create an 'order'**
+- the order contains a ammount, currency and some info about the payee (merchant)
+- there is **not** reference to the payer (buyer, customer) at this time
+- as a response we get an 'id' and a 'status' and some other stuff
+     - status is 'CREATED'
+     - now we can let us show the order and get the approval-Link
+
+**3.2 the payer have to approve the 'order'**
+- for this there is a spezial URL > the approval-link vom 3.1
+- the payer (buyer, customer) have to login with that link
+     - status is now 'APPROVED'
+     - in addition the name and address from the payer are set
+
+**3.3 finally we can authorize the order**
+- again we let us show the order
+     - status is 'APPROVED'
+     - name and address are set (should we check this with our data?)
+
+
 
