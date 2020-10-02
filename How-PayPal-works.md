@@ -35,10 +35,14 @@ Paypal offers a sandbox for testing our scripts.
      - status is now 'APPROVED'
      - in addition the name and address from the payer are set
 
-**3.3 finally we can authorize the order**
+**3.3 finally we can capture the order**
 - again we let us show the order
      - status is 'APPROVED'
      - name and address are set (should we check this with our data?)
+     - the approval-link is removed
+- if the status is 'APPROVED' we can capture the order
+     - status changes to 'ELIGIBLE'
+     - and after a new show order statement status becomes 'COMPLETED'
 
 
 
