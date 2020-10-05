@@ -1,5 +1,5 @@
 # WikiPages
-These pages can be edited as normal wiki pages. You have to call teh plubin bobshop in each of it as shown below.
+These pages can be edited as normal wiki pages. You have to call the plugin bobshop in each of it as shown below.
 
 ## Shop
 You not really need this site, but in the standard configuration it will be used to show some products from the products tracker.
@@ -31,8 +31,13 @@ Shows teh summary of the complete order:
 
      `{bobshop type=checkout}`
 
+
 ## bobshop_order_submitted
 After the order was submitted.
+
+     `{bobshop type='order_submitted'}`
+
+## bobshop_paypalAfterTransaction
 
 
 
