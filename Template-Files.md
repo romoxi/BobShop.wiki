@@ -1,6 +1,6 @@
 Smarty template files are used for layout.
 
-The template files (*.tpl) are locatet in:
+The template files (*.tpl) are located in:
 
      `\templates\wiki-plugins\`
 
@@ -29,5 +29,17 @@ Shows the shopping cart
 
 
 ## cashierpage.tpl
-Summary of the cart and shippment
-Selection for payment
+Summary of the cart, shippment and userdata
+Userdata is included (userdetail_inc.tpl)
+Cart is included (cartdetail_inc.tpl)
+Selection for payment is provided
+
+**Required FORM action is:**
+- action="tiki-index.php?page=bobshop_checkout"
+
+**Required FORM fields are:**
+- payment > itemId from tracker payment
+- revocation > time
+- tos > time
+- action > checkout (hidden)
+
