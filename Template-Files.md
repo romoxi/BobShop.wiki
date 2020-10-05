@@ -10,6 +10,23 @@ and are named as followed
 
 where * is the name of the template
 
+
+## button_add.tpl
+Shows the "add to cart" button.
+
+**Available Variables:**
+- productId
+- addToCartButtonText
+
+
+**Required FORM action is:**
+- action="{query _type=relative _keepall=y}"
+
+**Required FORM fields are:**
+- productId > the producId from the products tracker
+- action > add_to_cart
+
+
 ## shop.tpl
 Shows all products.
 
