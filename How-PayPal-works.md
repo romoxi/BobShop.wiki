@@ -15,7 +15,7 @@ Paypal offers a sandbox for testing our scripts.
      - The 'Account ID'  is later called 'merchant_id' (in case the account is the merchant)
      - Password: Change the password and you can try to login with https://sandbox.paypal.com
 
-**2. we a REST API app**
+**2. we need a REST API app**
 - [My Apps & Credentials] > [Create app]
      - this app have to be joined to one of the account from step 1. 
      - the provided 'Client ID' and 'Secret' will be used later
