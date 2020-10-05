@@ -108,3 +108,7 @@ the sum-Fields will be stored in the orders-tracker
 ## message.tpl
 Uses the Plugin REMARKSBOX for outputs.
 
+
+##paypal_completed.tpl
+Show some THANX stuff after the buyer have succesfully payed per PayPal.
+
