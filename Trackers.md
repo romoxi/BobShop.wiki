@@ -44,3 +44,9 @@ Fields:
 - pic1 (files); picture
 - wikipage (wiki page); the first line is the name of a wikipage
 
+## bobshop_payment
+all payment methodes
+
+
+## User
+This tracker will be managed by the wiki itself. We add some custom fields.
