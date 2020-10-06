@@ -1,5 +1,7 @@
 Availbale user variables in bobshop.php   
 
+$userDataDetail = 
+
         `Array ( 
 		[userId] => 1 
 		[email] => robertl.hartmann@t-online.de 
