@@ -119,7 +119,7 @@ Returns a array with all available config variables.
 		[userTitleFieldId] => 32 
 		[userFirstNameFieldId] => 33 
 		[shopConfigItemId] => 5 
-		[shopConfig_shop_name] => Shop 
+		[shopConfig_shopName] => Shop 
 		[shopConfig_active] => y 
 		[shopConfig_addToCartButtonText] => In den Warenkorb 
 		[shopConfig_cashierButtonText] => zur Kasse 
