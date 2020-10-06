@@ -137,5 +137,6 @@ Returns a array with all available config variables.
 		[shopConfig_TermsOfServicePage] => AGB 
 		[shopConfig_RevocationNotice] => Widerruf 
 		[shopConfig_currencySymbol] => € 
-		[shopConfig_currencyShortcut] => EUR 
+		[shopConfig_currencyShortcut] => EUR
+                [shopconfig_emailSender] => mail@example.com 
 		) `
