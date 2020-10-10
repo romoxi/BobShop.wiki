@@ -26,3 +26,7 @@ returns
 		[bobshopOrderPaymentPayeeMerchantId] => UHH9EV6YQ 
 		[bobshopOrderPaymentPayerId] => XCWJ44D32 
 		)`
+
+**status**
+0 = not set; 1 = cart in use; 2 = order submitted; 3 = order confirmed; 4 = order payed; 5 = payed and shipped; 6 = not payed and shipped; 10 = invited offer submitted; 11 = offer under progress; 12 = offer sent
+
