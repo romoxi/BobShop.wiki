@@ -22,5 +22,8 @@ Some ideas:
 **info:**
 - no buying is available
 - prices will be displayed
+- no cart
+- no add to cart button
+
 
 
