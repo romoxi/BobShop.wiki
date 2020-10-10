@@ -9,7 +9,7 @@ Some ideas:
 - paypal runs in sandbox
 - some additional hints for the customer, that we are in sandbox mode
 
-**offermode:**
+**offer:**
 - instead of buying the customer can send the cart to invite an offer
 
 **presentation:**
@@ -17,6 +17,6 @@ Some ideas:
 - prices are not displayed
 
 **info:**
-- like presentation
+- no buying is available
 - prices will be displayed
 
