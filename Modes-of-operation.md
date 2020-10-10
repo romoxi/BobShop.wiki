@@ -15,8 +15,10 @@ Some ideas:
 **presentation:**
 - no buying is available
 - prices are not displayed
+- the cart is called watchlist
 
 **info:**
 - no buying is available
 - prices will be displayed
+- the cart is called watchlist
 
