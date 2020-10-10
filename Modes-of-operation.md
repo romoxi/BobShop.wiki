@@ -7,10 +7,11 @@ Some ideas:
 
 **sandbox:**
 - paypal runs in sandbox
-- some additional hints for the customer, that we are in sandbox mode
+- some additional hints for the customer, that we are in sandbox mode?
 
 **offer:**
 - instead of buying the customer can send the cart to invite an offer
+- prices are not displayed
 
 **presentation:**
 - no buying is available
