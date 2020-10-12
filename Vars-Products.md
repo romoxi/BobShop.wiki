@@ -33,3 +33,25 @@ Returns
 			[bobshopProductActive] => 
 			) 
 		) `
+
+
+function get_tracker_shop_product_by_productId($productId, $shopConfig)
+
+Returns:
+
+     `	Array (
+		bobshopProductProductId => 2000
+		itemId => 170
+		bobshopProductName => Velotor Sport E
+		bobshopProductDescription => Radlkastl superduper mit vielen vielen Anschlussmöglichkeiten und mehr 
+		bobshopProductPrice => 80
+		bobshopProductTaxrateCat => 2
+		bobshopProductShippingCat => 1
+		bobshopProductCategory =>
+		bobshopProductPic1 => 10
+		bobshopProductWikipage => wikipage 2000
+		bobshopProductDeliveryTime => 2-3 Monate
+		bobshopProductEan => 123456789123
+		bobshopProductMaker => Immergie
+		bobshopProductActive => 1
+	)`
