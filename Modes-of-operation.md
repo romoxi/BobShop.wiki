@@ -10,10 +10,10 @@ Use this if you want to use the shop as a normal Webshop.
 
 **sandbox:**
 
-PayPal uses its sandbox accounts to pay the orders. Perfect for testing.
+- PayPal uses its sandbox accounts to pay the orders. Perfect for testing.
 - paypal runs in sandbox
 - some additional hints for the customer, that we are in sandbox mode?
-
+- order status is not modified after order is submitted (so the cart is still available - for testing the status can be changed manually in the tracker)
 
 **offer:**
 
