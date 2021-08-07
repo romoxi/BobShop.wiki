@@ -2,7 +2,8 @@ get_tracker_shop_order_items
 
 returns:
 
-
+Keys in dimension 0 is productId 
+dimension 1 is productFieldId
     `
     Array 
     ( 
